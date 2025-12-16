@@ -1,0 +1,54 @@
+/* Swiper styles */
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+@import 'swiper/css/effect-fade';
+
+/* Tailwind v4 base reset (replaces @tailwind base) */
+@import "tailwindcss/preflight";
+
+/* Tailwind utilities (ONLY directive left in v4) */
+@tailwind utilities;
+
+/* CSS variables */
+:root {
+  --primary: #e50914;
+  --secondary: #221f1f;
+  --accent: #f5f5f1;
+}
+
+body .bg-gray-900 {
+    background-color: var(--color-gray-900) /* oklch(21% 0.034 264.665) = #101828 */;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background:gray-800;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: red-600 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color:  red-700;
+}
+
+/* Movie card hover effect */
+.movie-card {
+  @apply transition-all duration-300 transform hover:scale-105 hover:z-10;
+}
+
+/* Premium badge */
+.premium-badge {
+  @apply absolute top-2 left-2 bg-linear-to-r from-yellow-500 to-orange-500 text-xs font-bold px-2 py-1 rounded;
+}
+
+/* Loading skeleton */
+.skeleton {
+  @apply animate-pulse bg-gray-700 rounded;
+}
